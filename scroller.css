@@ -1,0 +1,28 @@
+.scroller {
+  width: 100%;
+  overflow: hidden;
+  background: linear-gradient(90deg, #002868, #bf0a30);
+  color: #FFD700;
+  font-weight: 700;
+  font-size: 15px;
+  padding: 8px 0;
+  box-sizing: border-box;
+  white-space: nowrap;
+  position: relative;
+  z-index: 100;
+}
+
+.scroller span {
+  display: inline-block;
+  padding-left: 100%;
+  animation: scroll-left 16s linear infinite;
+}
+
+@keyframes scroll-left {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
